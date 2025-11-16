@@ -1,0 +1,118 @@
+<!doctype html>
+
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bangladesh 500 Taka — Mockup (Front & Back)</title>
+  <style>
+    :root{
+      --paper:#e6f3e8;
+      --accent:#2f7f4f;
+      --accent-dark:#1f5b38;
+      --orn:#9fbf9a;
+      --text:#133d2b;
+      font-size:16px;
+    }
+    body{font-family: 'Noto Sans', Arial, sans-serif; background:#222; padding:32px; color:var(--text);}
+    .wrap{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}.note{width:100%;height:560px;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.6);overflow:hidden;position:relative;background:var(--paper);border:2px solid rgba(0,0,0,.06)}
+
+/* paper texture */
+.note::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(0deg, rgba(255,255,255,0.02) 0 1px, transparent 1px 6px), repeating-linear-gradient(90deg, rgba(0,0,0,0.01) 0 1px, transparent 1px 12px);mix-blend-mode:overlay;pointer-events:none}
+
+/* FRONT */
+.front{background:linear-gradient(180deg,#dff4e6,#eaf9ef 60%);} 
+.front .toprow{display:flex;justify-content:space-between;padding:18px 22px}
+.front h1{font-size:28px;margin:0;letter-spacing:2px;color:var(--accent-dark)}
+.denom{font-weight:800;font-size:56px;color:var(--accent);text-shadow:1px 1px 0 rgba(255,255,255,.5)}
+
+.portrait{position:absolute;right:28px;top:70px;width:180px;height:220px;background:#b5cbb3;border-radius:6px;box-shadow:inset 0 0 0 6px rgba(0,0,0,0.02);display:flex;align-items:center;justify-content:center}
+.portrait img{width:100%;height:100%;object-fit:cover;display:block}
+
+.center-text{padding:36px 24px 24px 24px}
+.bn-big{font-size:40px;font-weight:700;color:#8b4e21;font-family: 'Noto Serif', serif}
+.bn-small{margin-top:8px;color:#2f5f3f}
+
+.ornament{position:absolute;left:14px;bottom:14px;width:200px;height:80px;background:linear-gradient(90deg,var(--orn),transparent);border-radius:4px}
+
+/* BACK */
+.back{background:linear-gradient(180deg,#e9f6ea,#d7efe0);}
+.scene{padding:22px}
+.scene .title{font-size:28px;font-weight:700;margin-bottom:8px;color:var(--accent-dark)}
+.scene .art{height:360px;background-image:linear-gradient(180deg, rgba(47,127,79,0.05), rgba(47,127,79,0.02));border-radius:6px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.scene .art .placeholder{max-width:92%;text-align:center;opacity:.9}
+.scene .art svg{width:100%;height:100%;object-fit:contain}
+
+/* small details */
+.meta{position:absolute;left:22px;top:22px;font-weight:700;color:#0f3a2a}
+.serial{position:absolute;left:22px;bottom:22px;font-weight:700;color:#0f3a2a}
+
+/* responsive */
+@media (max-width:900px){.wrap{grid-template-columns:1fr}.note{height:480px}}
+
+/* helper for replacing images */
+.replace-note{font-size:12px;position:absolute;right:12px;bottom:12px;background:rgba(255,255,255,.8);padding:6px;border-radius:6px}
+
+  </style>
+</head>
+<body>
+  <h2 style="color:#fff;margin-bottom:18px">Bangladesh 500 Taka — HTML mockup (Front & Back)</h2>
+  <div class="wrap"><!-- FRONT -->
+<div class="note front" id="front">
+  <div class="meta">BANGLADESH BANK</div>
+  <div class="toprow">
+    <h1>BANGLADESH BANK</h1>
+    <div class="denom">500</div>
+  </div>
+
+  <div class="center-text">
+    <div class="bn-big">পাঁচ শত টাকা</div>
+    <div class="bn-small">বাংলাদেশ ব্যাংক কর্তৃক প্রদেয়</div>
+  </div>
+
+  <div class="portrait">
+    <!-- Replace portrait.jpg with your portrait image -->
+    <img src="portrait.jpg" alt="portrait placeholder" onerror="this.style.opacity=.12; this.style.background='linear-gradient(135deg,#cfe9cf,#dbeedb)'; this.alt='replace portrait.jpg'"/>
+  </div>
+
+  <div class="ornament"></div>
+  <div class="serial">S/N ৫ ১২৩৪৫৬৭</div>
+  <div class="replace-note">Replace <code>portrait.jpg</code> with your image</div>
+</div>
+
+<!-- BACK -->
+<div class="note back" id="back">
+  <div class="meta">FIVE HUNDRED TAKA</div>
+  <div class="scene">
+    <div class="title">FIVE HUNDRED TAKA</div>
+    <div class="art">
+      <div class="placeholder">
+        <!-- Simple SVG stylized scene as placeholder. You can replace with a photo named 'scene.jpg' -->
+        <svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#eaf6ea"/><stop offset="1" stop-color="#d7efe0"/></linearGradient>
+          </defs>
+          <rect width="1200" height="600" fill="url(#g)"/>
+          <g transform="translate(60,40) scale(0.8)">
+            <g fill="none" stroke="#2f7f4f" stroke-width="2">
+              <path d="M20 420 Q140 300 260 420 T500 420" opacity="0.6"/>
+              <path d="M40 320 L120 240 L200 320" opacity="0.7"/>
+            </g>
+            <g transform="translate(280,160) scale(.9)" fill="#2f7f4f" opacity="0.9">
+              <circle cx="80" cy="80" r="40"/>
+              <rect x="20" y="120" width="120" height="40" rx="6"/>
+            </g>
+            <text x="20" y="520" fill="#1f5b38" font-size="36" font-weight="700">বাংলাদেশ ব্যাংক</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="serial">S/N ৮ ৯৮৭৬৫৪</div>
+  <div class="replace-note">Replace <code>scene.jpg</code> to use a real back image</div>
+</div>
+
+  </div>  <p style="color:#ddd;margin-top:18px;max-width:1100px">ব্যবহার: এটি একক HTML ফাইল। GitHub-এ প্রকাশ করতে <strong>index.html</strong> নামে সংরক্ষণ করে রিপোজিটরিতে আপলোড করুন। ছবিগুলো প্রতিস্থাপন করতে একই ফোল্ডারে <code>portrait.jpg</code> এবং <code>scene.jpg</code> যোগ করুন।</p>
+</body>
+</html>
